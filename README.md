@@ -6,6 +6,6 @@ Vídeo explicativo com avatar e voz do Nei (Explicavideos v2), em 16:9 e 9:16. V
 
 - Assistir: https://linnoff88-dev.github.io/arckhe-ia-20-novidades/videos/
 - YouTube: https://www.youtube.com/watch?v=3Iup-UdtXdE (16:9) · https://www.youtube.com/watch?v=QE1MR95i47M (9:16)
-- Todos os vídeos: https://linnoff88-dev.github.io/arckhe-ia-20-novidades/videos
+- Todos os vídeos: https://linnoff88-dev.github.io/arckhe-ia-20-novidades/videos/
 
-Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ia-20-novidades).
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ia-20-novidades/).
